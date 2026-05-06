@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Programador - CSS Avanzado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+        <header class="cabecera">
+            <nav class="barra-navegacion">
+                <div class="logo">
+                    <h2>Mi Portafolio</h2>
+                </div>
+                <div class="enlaces-nav">
+                    <a href="#proyectos">Proyectos</a>
+                    <a href="#habilidades">Habilidades</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+            </nav>
+        </header>
+        <section class="hero">
+            <h1>Hola, soy <span>Veronica Castro</span></h1>
+            <p>Creo soluciones web con las últimas tecnologías</p>
+            <a href="#contacto" class="boton-accion">Contáctame</a>
+        </section>
+        <section id="proyectos" class="proyectos">
+            <h2>Mis Proyectos</h2>
+            <div class="cuadricula-proyectos">
+                <article class="tarjeta-proyecto">
+                    <div class="imagen-proyecto">
+                        <img src="assets/images/e-commerce.jpg" alt="Proyecto 1">
+                    </div>
+                    <div class="contenido-proyecto">
+                        <h3>E-Commerce</h3>
+                        <p>Tienda online desarrollada con Recat y Node.js</p>
+                        <div class="etiquetas-proyecto">
+                            <span class="etiqueta">React</span>
+                            <span class="etiqueta">Node.js</span>
+                            <span class="etiqueta">MongoDB</span>
+                       </div>
+                    </div>
+                </article>
+                <article class="tarjeta-proyecto">
+                    <div class="imagen-proyecto">
+                        <img src="assets/images/realstate.jpg" alt="Proyecto 2">
+                    </div>
+                    <div class="contenido-proyecto">
+                        <h3>Web Inmobiliaria</h3>
+                        <p>Sitio web responsivo para una Inmobiliaria</p>
+                        <div class="etiquetas-proyecto">
+                            <span class="etiqueta">HTML5</span>
+                            <span class="etiqueta">CSS</span>
+                            <span class="etiqueta">Javascript</span>
+                       </div>
+                    </div>
+                </article>
+                <article class="tarjeta-proyecto">
+                    <div class="imagen-proyecto">
+                        <img src="assets/images/dashboard.jpg" alt="Proyecto 3">
+                    </div>
+                    <div class="contenido-proyecto">
+                        <h3>App de Finanzas</h3>
+                        <p>Aplicación para gestión de finanzas personales</p>
+                        <div class="etiquetas-proyecto">
+                            <span class="etiqueta">Vue.js</span>
+                            <span class="etiqueta">firebase</span>
+                            <span class="etiqueta">Tailwind</span>
+                       </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="habilidades" class="habilidades">
+            <h2>Mis Habilidades</h2>
+            <div class="contenedor-habilidades">
+                <div class="item-habilidad">
+                    <h3>Frontend</h3>
+                    <p>HTML5, CSS, Javascript, React, Vue.js</p>
+                </div>
+                <div class="item-habilidad">
+                    <h3>Backend</h3>
+                    <p>Node.js, Express, Python, Django</p>
+                </div>
+                <div class="item-habilidad">
+                    <h3>Bases de Datos</h3>
+                    <p>MongoDB, MySQL, PostgreSQL</p>
+                </div>
+                <div class="item-habilidad">
+                    <h3>Herramientas</h3>
+                    <p>Git, Docker, AWS</p>
+                </div>
+                <div class="item-habilidad">
+                    <h3>Diseño</h3>
+                    <p>Figma, Adobe XD, UI/UX</p>
+                </div>
+            </div>
+        </section>
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+            <form class="formulario-contacto">
+                <div class="grupo-formulario">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" class="control-formulario" required>
+                </div>
+                <div class="grupo-formulario">
+                    <label for="email">Email</label>
+                    <input type="text" id="email" class="control-formulario" required>
+                </div>
+                <div class="grupo-formulario">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea type="text" id="mensaje" class="control-formulario" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="boton-accion">Enviar mensaje</button>
+            </form>
+        </section>
+        <footer class="pie-pagina">
+            <div class="enlaces-sociales">
+                <a href="#">Github</a>
+                <a href="#">LinkledIn</a>
+                <a href="#">Twitter</a>
+            </div>
+            <p>&copy; 2026 Mi Portafolio - Desarrollado con CSS Avanzado</p>
+        </footer>
+    </div>
+</body>
+</html>
